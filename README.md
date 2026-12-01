@@ -1,3 +1,27 @@
+# Привет! 👋 Я занимаюсь AI Engineering & Python разработкой
+
+Добро пожаловать в мое портфолио! Здесь я собираю проекты, связанные с большими языковыми моделями (LLM), поиском по документам (RAG) и автоматизацией процессов.
+
+## 🚀 Мои ключевые компетенции
+*   **Python:** Разработка бэкенда, работа с API, парсинг данных.
+*   **AI & RAG:** Создание ассистентов с гибридным поиском (BM25 + Векторы), работа с векторными базами данных (ChromaDB, FAISS).
+*   **LLM Integration:** Интеграция OpenAI API и локальных моделей (SentenceTransformers).
+*   **UI:** Быстрое прототипирование интерфейсов на Streamlit.
+
+## 🛠️ Мой стек технологий
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+
+## 📂 Мои избранные проекты
+
+### 🤖 [NexaCRM AI Support Operator (Hybrid RAG)](https://github.com/AICodexProjects/nexacrm-rag-support-bot)
+Умный бот техподдержки, который отвечает на вопросы по документации. 
+*Реализован настоящий RAG, гибридный поиск (BM25 + Vector) с объединением через RRF и прозрачная диагностика поиска в интерфейсе.*
+
+---
+📫 **Как со мной связаться:** (почта: valsw4@gmail.com  Telegram: @Valery 3298
 ## Hi there 👋
 
 <!--
