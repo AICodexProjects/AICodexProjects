@@ -26,7 +26,7 @@
 7/7 тестовых вопросов в Colab, guardrail `post_check` для цен и контактов, без галлюцинаций на вне-контекстных вопросах.
 
 ---
-📫 **Как со мной связаться:** (почта: valsw4@gmail.com  Telegram: @Valery 3298
+📫 **Как со мной связаться:** (почта: valsw4@gmail.com  Telegram:https://t.me/Valery3298
 ## Hi there 👋
 
 <!--
