@@ -20,6 +20,11 @@
 Умный бот техподдержки, который отвечает на вопросы по документации. 
 *Реализован настоящий RAG, гибридный поиск (BM25 + Vector) с объединением через RRF и прозрачная диагностика поиска в интерфейсе.*
 
+
+### [RAG-консультант SkyStep Academy](https://github.com/AICodexProjects/rag-skystep-consultant)
+Учебный RAG-пайплайн для FAQ онлайн-школы: `multilingual-e5-small` → FAISS → `Qwen2.5-1.5B-Instruct` + системный промпт. 
+7/7 тестовых вопросов в Colab, guardrail `post_check` для цен и контактов, без галлюцинаций на вне-контекстных вопросах.
+
 ---
 📫 **Как со мной связаться:** (почта: valsw4@gmail.com  Telegram: @Valery 3298
 ## Hi there 👋
