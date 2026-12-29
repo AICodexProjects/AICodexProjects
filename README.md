@@ -25,6 +25,8 @@
 Учебный RAG-пайплайн для FAQ онлайн-школы: `multilingual-e5-small` → FAISS → `Qwen2.5-1.5B-Instruct` + системный промпт. 
 7/7 тестовых вопросов в Colab, guardrail `post_check` для цен и контактов, без галлюцинаций на вне-контекстных вопросах.
 
+### [AeroSky RAG Assistant (оптимизация RAG)](https://github.com/AICodexProjects/rag-aerosky)
+RAG-ассистент по базе знаний авиакомпании: чанкинг, FAISS, Qwen2.5-1.5B-Instruct, Gradio, защита от галлюцинаций (`cosine_dist_threshold=0.65`) и эксперименты с `chunk_size`, `overlap`, `top_k`.
 ---
 📫 **Как со мной связаться:** (почта: valsw4@gmail.com  Telegram:https://t.me/Valery3298
 ## Hi there 👋
